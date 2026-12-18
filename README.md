@@ -414,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/vidhi992/leetcode/tree/master/0322-coin-change) |
+| [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 ## Linked List
 |  |
 | ------- |
@@ -505,4 +506,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/vidhi992/leetcode/tree/master/2301-match-substring-after-replacement) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
