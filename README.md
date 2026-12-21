@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/vidhi992/leetcode/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/vidhi992/leetcode/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/vidhi992/leetcode/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/vidhi992/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0605-can-place-flowers](https://github.com/vidhi992/leetcode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vidhi992/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/vidhi992/leetcode/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/vidhi992/leetcode/tree/master/0994-rotting-oranges) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/vidhi992/leetcode/tree/master/0368-largest-divisible-subset) |
 | [0494-target-sum](https://github.com/vidhi992/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/vidhi992/leetcode/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/vidhi992/leetcode/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/vidhi992/leetcode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1043-partition-array-for-maximum-sum](https://github.com/vidhi992/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/vidhi992/leetcode/tree/master/0322-coin-change) |
+| [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/vidhi992/leetcode/tree/master/0994-rotting-oranges) |
