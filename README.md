@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/vidhi992/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vidhi992/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/vidhi992/leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/vidhi992/leetcode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/vidhi992/leetcode/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/vidhi992/leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -398,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
@@ -449,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/vidhi992/leetcode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/vidhi992/leetcode/tree/master/0542-01-matrix) |
@@ -552,12 +555,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
