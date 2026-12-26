@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0945-minimum-increment-to-make-array-unique](https://github.com/vidhi992/leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0994-rotting-oranges](https://github.com/vidhi992/leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/vidhi992/leetcode/tree/master/0997-find-the-town-judge) |
+| [1020-number-of-enclaves](https://github.com/vidhi992/leetcode/tree/master/1020-number-of-enclaves) |
 | [1029-two-city-scheduling](https://github.com/vidhi992/leetcode/tree/master/1029-two-city-scheduling) |
 | [1043-partition-array-for-maximum-sum](https://github.com/vidhi992/leetcode/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/vidhi992/leetcode/tree/master/1048-longest-string-chain) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/vidhi992/leetcode/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/vidhi992/leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/vidhi992/leetcode/tree/master/1020-number-of-enclaves) |
 | [1260-shift-2d-grid](https://github.com/vidhi992/leetcode/tree/master/1260-shift-2d-grid) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vidhi992/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Simulation
@@ -458,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/vidhi992/leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/vidhi992/leetcode/tree/master/1020-number-of-enclaves) |
 ## Linked List
 |  |
 | ------- |
@@ -559,12 +562,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/vidhi992/leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/vidhi992/leetcode/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/vidhi992/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vidhi992/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/vidhi992/leetcode/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/vidhi992/leetcode/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
