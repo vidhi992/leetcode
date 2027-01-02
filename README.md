@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vidhi992/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/vidhi992/leetcode/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2233-maximum-product-after-k-increments](https://github.com/vidhi992/leetcode/tree/master/2233-maximum-product-after-k-increments) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/vidhi992/leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vidhi992/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/vidhi992/leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/vidhi992/leetcode/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vidhi992/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/vidhi992/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/vidhi992/leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/vidhi992/leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2301-match-substring-after-replacement](https://github.com/vidhi992/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vidhi992/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/vidhi992/leetcode/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1534-count-good-triplets](https://github.com/vidhi992/leetcode/tree/master/1534-count-good-triplets) |
 | [1995-count-special-quadruplets](https://github.com/vidhi992/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/vidhi992/leetcode/tree/master/2171-removing-minimum-number-of-magic-beans) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/vidhi992/leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/vidhi992/leetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/vidhi992/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/vidhi992/leetcode/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
